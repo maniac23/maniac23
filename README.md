@@ -34,7 +34,7 @@ Swift · SwiftUI · Electron · MCP · AI Developer Tools
 
 ### Harnspace
 
-[![Harnspace](assets/harnspace-cover.png)](https://github.com/maniac23/harnspace)
+[![Harnspace](assets/harnspacee-cover.png)](https://github.com/maniac23/harnspace)
 
 A local-first AI Harness Manager for macOS.
 
