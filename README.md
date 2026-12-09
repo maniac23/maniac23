@@ -1,55 +1,57 @@
-# Hey, I'm Mik, Frontend Developer 👋
+# Mikhail — Frontend Developer & Indie Maker
 
-I build thoughtful digital products, developer tools, and user experiences.
+I build web applications, developer tools, and independent products.
 
-My primary focus is frontend engineering with Vue, Nuxt, and TypeScript. I enjoy solving architectural challenges, crafting intuitive interfaces, and turning ideas into real products.
+My primary focus is frontend engineering with Vue, Nuxt, and TypeScript. I care about clean architecture, thoughtful interfaces, and turning ideas into useful products.
 
-### What I do
+## What I work on
 
-- Build modern web applications with Vue, Nuxt, and TypeScript
-- Design maintainable architectures and reusable UI systems
-- Develop independent products and developer tools
-- Explore native macOS development with Swift and SwiftUI
-- Experiment with AI-powered development workflows
+- **Frontend engineering** — building modern web applications with Vue, Nuxt, and TypeScript.
+- **Product development** — taking ideas from concept to working software.
+- **Developer tools** — creating tools that improve developer workflows.
+- **AI ecosystem** — exploring coding agents, MCP, and AI-powered workflows.
+- **macOS development** — experimenting with Swift and SwiftUI.
 
-### Tech Stack
+## Tech Stack
 
-**Frontend**
+**Core**
 
 Vue.js · Nuxt · TypeScript · JavaScript · Pinia · SCSS
 
-**UI & Architecture**
+**UI & Engineering**
 
 Ant Design Vue · Component Architecture · Design Systems
 
-**Tools & Ecosystem**
+**Tools**
 
-Git · Vite · Yarn · Electron · SQLite
+Git · Vite · Yarn
 
-**Currently Exploring**
+**Exploring**
 
-Swift · SwiftUI · AI Developer Tools · MCP
+Swift · SwiftUI · Electron · MCP · AI Developer Tools
 
-### Selected Projects
+## Selected Projects
 
-#### Harnspace
+### [Harnspace](https://github.com/maniac23/harnspace)
+
 A local-first AI Harness Manager for macOS.
 
-Bringing Skills, MCP servers, Plugins, and AI agent configurations together in one place.
+Manage Skills, MCP servers, Plugins, and AI agent configurations across coding tools.
 
-`Electron` `Vue` `TypeScript`
+`TypeScript` `AI Tools` `macOS`
 
-#### GoScope
-A macOS menu bar application for monitoring OpenCode Go usage.
+### [GoScope](https://github.com/maniac23/goscope)
 
-Track usage limits, requests, tokens, and historical trends in a native macOS experience.
+A native macOS menu bar application for monitoring OpenCode Go usage.
+
+Track usage limits, requests, tokens, and historical trends.
 
 `Swift` `SwiftUI` `macOS`
 
-### Beyond Code
+## Connect
 
-🎸 Electric guitar · Rock music · Building things
+[LinkedIn](https://www.linkedin.com/in/mikhail-tukai/)
 
 ---
 
-*Building things that are useful, thoughtful, and enjoyable to use.*
+*Building useful things, one idea at a time.*
