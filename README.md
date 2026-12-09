@@ -32,19 +32,19 @@ Swift · SwiftUI · Electron · MCP · AI Developer Tools
 
 ## Selected Projects
 
-### [Harnspace](https://github.com/maniac23/harnspace)
+### Harnspace
+
+[![Harnspace](assets/harnspace-cover.png)](https://github.com/maniac23/harnspace)
 
 A local-first AI Harness Manager for macOS.
 
-Manage Skills, MCP servers, Plugins, and AI agent configurations across coding tools.
+`Electron` `Vue` `TypeScript`
 
-`TypeScript` `AI Tools` `macOS`
+### GoScope
 
-### [GoScope](https://github.com/maniac23/goscope)
+[![GoScope](assets/goscope-cover.png)](https://github.com/maniac23/goscope)
 
-A native macOS menu bar application for monitoring OpenCode Go usage.
-
-Track usage limits, requests, tokens, and historical trends.
+A native macOS menu bar app for monitoring OpenCode Go usage.
 
 `Swift` `SwiftUI` `macOS`
 
